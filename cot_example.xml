@@ -1,0 +1,9 @@
+<?xml version="1.0" standalone="yes"?>
+<event version="2.0" uid="QUALQUERPORRA123" type="a-f-G-E-S" time="2025-06-15T04:27:29" start="2025-06-15T04:27:29" stale="2025-06-15T04:28:29" how="m-g">
+  <point lat="35.41188169442425" lon="-73.79630048609683" hae="224.1590087890625" ce="0" le="0" />
+  <detail>
+    <precisionlocation geopointsrc="DTED0" altitudesrc="DTED0" />
+    <track course="40" speed="50" />
+    <remarks>ARMATAK</remarks>
+  </detail>
+</event>
