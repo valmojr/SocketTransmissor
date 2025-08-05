@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<event type="b-r-F-I-P-S-R-U" version="2.0" how="m-g" uid="test_6b157ecb-eaca-4774-afb7-bb11427e1bfe" time="2025-04-23T07:06:48.031Z" start="2025-04-23T07:06:48.031Z" stale="2025-04-23T07:12:48.031Z">
+  <point ce="9999999" le="9999999" hae="0.00143909" lat="-22.5848" lon="-43.112017" />
+  <detail>
+    <takv device="PS RDC" os="TAK BRASIL" platform="TAK BRASIL" version="1.0.0" />
+    <contact callsign="João da Silva" />
+    <uid Droid="João da Silva"/>
+    <track course="171" speed="0" />
+    <status battery="89" />
+    <__group name="Yellow" role="Forward Observer" />
+  </detail>
+</event>
